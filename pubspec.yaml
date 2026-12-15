@@ -27,7 +27,7 @@ dependencies:
   image_cropper: ^14.0.0
   image_picker: ^1.2.4
   intl: ^0.20.2
-  markdown: ^7.0.0
+  markdown: ^7.4.0
   mime: ^2.1.0
   package_info_plus: ^10.2.2
   photo_view: ^0.15.0
