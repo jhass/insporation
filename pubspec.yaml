@@ -11,7 +11,7 @@ dependencies:
     sdk: flutter
   flutter_localizations:
     sdk: flutter
-  cronet_http: 1.10.2
+  cronet_http: 1.10.3
   cupertino_http: 3.3.0
   app_badge_plus: ^1.4.0
   carousel_slider: ^5.1.2
