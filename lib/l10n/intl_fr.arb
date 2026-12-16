@@ -1527,73 +1527,73 @@
         "type": "text",
         "placeholders": {}
     },
-    "replyToComment": "",
+    "replyToComment": "Répondre",
     "@replyToComment": {
         "description": "Tooltip for reply to comment button",
         "type": "text",
         "placeholders": {}
     },
-    "aboutBuildDateLabel": "",
+    "aboutBuildDateLabel": "Date de build",
     "@aboutBuildDateLabel": {
         "description": "Label for the build date info row on the about page",
         "type": "text",
         "placeholders": {}
     },
-    "aboutBuildNumberLabel": "",
+    "aboutBuildNumberLabel": "Numéro de build",
     "@aboutBuildNumberLabel": {
         "description": "Label for the build number info row on the about page",
         "type": "text",
         "placeholders": {}
     },
-    "failedToLikeComment": "",
+    "failedToLikeComment": "Impossible d'aimer le commentaire",
     "@failedToLikeComment": {
         "description": "Error message after liking a comment failed",
         "type": "text",
         "placeholders": {}
     },
-    "failedToUnlikeComment": "",
+    "failedToUnlikeComment": "Impossible de ne plus aimer le commentaire",
     "@failedToUnlikeComment": {
         "description": "Error message after unliking a comment failed",
         "type": "text",
         "placeholders": {}
     },
-    "aboutServerLabel": "",
+    "aboutServerLabel": "Serveur",
     "@aboutServerLabel": {
         "description": "Label for the server info row on the about page",
         "type": "text",
         "placeholders": {}
     },
-    "aboutCodeOfConductLabel": "",
+    "aboutCodeOfConductLabel": "Code de conduite",
     "@aboutCodeOfConductLabel": {
         "description": "Label for the code of conduct link on the about page",
         "type": "text",
         "placeholders": {}
     },
-    "aboutVersionLabel": "",
+    "aboutVersionLabel": "Version",
     "@aboutVersionLabel": {
         "description": "Label for the app version info row on the about page",
         "type": "text",
         "placeholders": {}
     },
-    "aboutServerVersionLabel": "",
+    "aboutServerVersionLabel": "Version du serveur",
     "@aboutServerVersionLabel": {
         "description": "Label for the server version info row on the about page",
         "type": "text",
         "placeholders": {}
     },
-    "aboutChildSafetyLabel": "",
+    "aboutChildSafetyLabel": "Protection de l'enfance",
     "@aboutChildSafetyLabel": {
         "description": "Label for the child safety link on the about page",
         "type": "text",
         "placeholders": {}
     },
-    "aboutAccountLabel": "",
+    "aboutAccountLabel": "Compte",
     "@aboutAccountLabel": {
         "description": "Label for the account info row on the about page",
         "type": "text",
         "placeholders": {}
     },
-    "errorPodVersionTooOld": "",
+    "errorPodVersionTooOld": "Ce pod utilise diaspora* {serverVersion}, mais insporation* nécessite au moins diaspora* {minimumVersion}. Veuillez demander à l'administrateur de votre serveur de mettre à jour le pod.",
     "@errorPodVersionTooOld": {
         "description": "Error message shown when the pod's diaspora* version is too old for this app",
         "type": "text",
@@ -1606,55 +1606,55 @@
             }
         }
     },
-    "aboutLoadingPlaceholder": "",
+    "aboutLoadingPlaceholder": "chargement…",
     "@aboutLoadingPlaceholder": {
         "description": "Placeholder shown while a value is still being loaded on the about page",
         "type": "text",
         "placeholders": {}
     },
-    "aboutNoneLabel": "",
+    "aboutNoneLabel": "aucun",
     "@aboutNoneLabel": {
         "description": "Displayed on the about page when no account is signed in",
         "type": "text",
         "placeholders": {}
     },
-    "aboutPrivacyPolicyLabel": "",
+    "aboutPrivacyPolicyLabel": "Politique de confidentialité",
     "@aboutPrivacyPolicyLabel": {
         "description": "Label for the privacy policy link on the about page",
         "type": "text",
         "placeholders": {}
     },
-    "aboutUnknownLabel": "",
+    "aboutUnknownLabel": "inconnu",
     "@aboutUnknownLabel": {
         "description": "Displayed on the about page when a value cannot be determined",
         "type": "text",
         "placeholders": {}
     },
-    "aboutBuildCommitLabel": "",
+    "aboutBuildCommitLabel": "Commit de build",
     "@aboutBuildCommitLabel": {
         "description": "Label for the build commit info row on the about page",
         "type": "text",
         "placeholders": {}
     },
-    "aboutPageTitle": "",
+    "aboutPageTitle": "À propos",
     "@aboutPageTitle": {
         "description": "Title of the about page",
         "type": "text",
         "placeholders": {}
     },
-    "aboutHelpTranslateLabel": "",
+    "aboutHelpTranslateLabel": "Aider à traduire",
     "@aboutHelpTranslateLabel": {
         "description": "Label for the Weblate translation contribution link on the about page",
         "type": "text",
         "placeholders": {}
     },
-    "aboutBuildTypeLabel": "",
+    "aboutBuildTypeLabel": "Type de build",
     "@aboutBuildTypeLabel": {
         "description": "Label for the build type info row on the about page",
         "type": "text",
         "placeholders": {}
     },
-    "aboutGithubRepositoryLabel": "",
+    "aboutGithubRepositoryLabel": "Dépôt GitHub",
     "@aboutGithubRepositoryLabel": {
         "description": "Label for the GitHub repository link on the about page",
         "type": "text",
