@@ -409,26 +409,26 @@ packages:
     dependency: "direct main"
     description:
       name: image_cropper
-      sha256: "05775380c8414991314738319658badfb31f565419ee4c30245f24e28c90e8d4"
+      sha256: "0da4ec06231f6eef236eec96e2db799b1edb3c357f8618ca954ea9aca43587f2"
       url: "https://pub.dev"
     source: hosted
-    version: "14.0.0"
+    version: "14.1.0"
   image_cropper_for_web:
     dependency: transitive
     description:
       name: image_cropper_for_web
-      sha256: ad4be36317d5aab9fddf4b99e4d316c06bcf75155f76d18cb814522de2b393d4
+      sha256: e4393d152a7e9eee1483d49c539f24530016344973a7891332340e4e2162ec29
       url: "https://pub.dev"
     source: hosted
-    version: "8.0.1"
+    version: "8.1.1"
   image_cropper_platform_interface:
     dependency: transitive
     description:
       name: image_cropper_platform_interface
-      sha256: "4e4d874a7e71321d94fae45cb6ea5562043c828e3c71d4031b902301ff73c5ff"
+      sha256: f19a4ee77a084846ad54b54e689c67094ff99cca01d98369cdacd11f16a19813
       url: "https://pub.dev"
     source: hosted
-    version: "9.0.0"
+    version: "9.1.0"
   image_picker:
     dependency: "direct main"
     description:
